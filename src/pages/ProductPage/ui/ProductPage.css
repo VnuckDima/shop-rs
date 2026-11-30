@@ -221,10 +221,6 @@
 }
 
 
-.product-page__media {
-  position: relative;
-}
-
 .product-page__favorite {
   position: absolute;
   top: 16px;

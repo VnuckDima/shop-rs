@@ -35,4 +35,12 @@ export default tseslint.config(
       },
     },
   },
+  {
+    files: ["server/dist/**"],
+    languageOptions: {
+      globals: {
+        ...globals.node,
+      },
+    },
+  },
 );
